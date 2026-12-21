@@ -1,42 +1,15 @@
-<div align="center">
-
 # Ryan Santos
 
-### Medicina × Matemática × Dados em Saúde
+Sou estudante de Medicina na EMESCAM. Antes disso, cursei três períodos no
+IMPA Tech.
 
-Estudante de Medicina na EMESCAM · ex-IMPA Tech
+Atualmente, estudo bioestatística, modelagem matemática e análise de dados
+em saúde, incluindo os cursos da Fiocruz sobre modelos computacionais e
+análise de dados para pesquisa no SUS.
 
-</div>
-
----
-
-## Sobre
-
-Minha trajetória passa por três mundos que, para mim, são um só: matemática,
-medicina e computação. Fiz 3 períodos no IMPA Tech e hoje estudo Medicina,
-com interesse em como modelos matemáticos e dados em saúde ajudam a entender
-doenças, epidemias e decisões clínicas.
-
-## O que estou estudando agora
-
-- **Modelos matemáticos e computacionais aplicados à pesquisa em saúde** — Fiocruz
-- **Análise de dados para pesquisa no SUS** — Fiocruz
-- **R e Bioestatística** — do dado bruto à interpretação
-- **Medicina na EMESCAM** — 2º período
-
-## Áreas de interesse
-
-- Modelagem matemática de epidemias
-- Epidemiologia e dados do SUS
-- Bioestatística aplicada à pesquisa clínica
-- Visualização e comunicação de dados em saúde
+Meus principais interesses são epidemiologia, modelagem de doenças e o uso
+de métodos quantitativos na pesquisa em saúde.
 
 ## Ferramentas
 
-`R` · `Python` · `Git`
-
----
-
-<div align="center">
-<sub>Matemática, medicina e computação para entender a saúde com mais profundidade.</sub>
-</div>
+R, Python e Git.
