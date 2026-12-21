@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ryancsantos/ryancsantos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ryan Santos
 
-Here are some ideas to get you started:
+### Medicina × Matemática × Dados em Saúde
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estudante de Medicina na EMESCAM · ex-IMPA Tech
+
+</div>
+
+---
+
+## Sobre
+
+Minha trajetória passa por três mundos que, para mim, são um só: matemática,
+medicina e computação. Fiz 3 períodos no IMPA Tech e hoje estudo Medicina,
+com interesse em como modelos matemáticos e dados em saúde ajudam a entender
+doenças, epidemias e decisões clínicas.
+
+## O que estou estudando agora
+
+- **Modelos matemáticos e computacionais aplicados à pesquisa em saúde** — Fiocruz
+- **Análise de dados para pesquisa no SUS** — Fiocruz
+- **R e Bioestatística** — do dado bruto à interpretação
+- **Medicina na EMESCAM** — 2º período
+
+## Áreas de interesse
+
+- Modelagem matemática de epidemias
+- Epidemiologia e dados do SUS
+- Bioestatística aplicada à pesquisa clínica
+- Visualização e comunicação de dados em saúde
+
+## Ferramentas
+
+`R` · `Python` · `Git`
+
+---
+
+<div align="center">
+<sub>Matemática, medicina e computação para entender a saúde com mais profundidade.</sub>
+</div>
